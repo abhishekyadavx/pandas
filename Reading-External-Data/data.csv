@@ -1,0 +1,8 @@
+# This is a comment line
+# Another comment line
+id,name,age,city
+1,Alice,25,New York
+2,Bob,30,Los Angeles
+3,Charlie,Not Available,London
+4,David,35,N/A
+5,Eve,22,Paris
