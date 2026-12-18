@@ -1,4 +1,4 @@
-""" Create a simple Series from a list """
+""" Pandas Series """
 
 import pandas as pd
 
