@@ -11,16 +11,16 @@ First, we need to load our data from the students.csv file into a DataFrame. The
 """
 import pandas as pd
 
-# df = pd.read_csv('students.csv')
-# name_column = df['name']
+df = pd.read_csv('students.csv')
+name_column = df['name']
 # You will see the output, which is a Pandas Series object containing all the names from the 'name' column.
 # Selecting a single column returns a Series, which is essentially a one-dimensional labeled array.
-# print(name_column)
+print(name_column)
 
 
 """ Select multiple columns by list """
 """
-we will expand on the previous technique to select multiple columns at once. To do this, instead of passing a single string, you pass a list of column names inside the selection brackets. Notice the use of double brackets [[]]: the outer brackets are for the selection itself, and the inner brackets create the list of columns.
+We will expand on the previous technique to select multiple columns at once. To do this, instead of passing a single string, you pass a list of column names inside the selection brackets. Notice the use of double brackets [[]]: the outer brackets are for the selection itself, and the inner brackets create the list of columns.
 """
 # Load the CSV file into a DataFrame
 df = pd.read_csv('students.csv')
