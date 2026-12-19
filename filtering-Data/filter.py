@@ -27,10 +27,10 @@ data = {
 df = pd.DataFrame(data)
 
 # Filter for employees older than 30
-# older_than_30 = df[df['Age'] > 30]
+older_than_30 = df[df['Age'] > 30]
 
-# print("Employees older than 30:")
-# print(older_than_30)
+print("Employees older than 30:")
+print(older_than_30)
 
 """ Combine filters using & operator """
 """
@@ -39,10 +39,10 @@ Combine multiple conditions to perform more complex filtering. You can combine b
 A crucial syntax rule is that each condition must be enclosed in parentheses () due to Python's operator precedence.
 """
 # Filter for employees in IT and older than 30.
-# it_and_older = df[(df['Department'] == 'IT') & (df['Age'] > 30)]
+it_and_older = df[(df['Department'] == 'IT') & (df['Age'] > 30)]
 
-# print("IT employees older than 30:")
-# print(it_and_older)
+print("IT employees older than 30:")
+print(it_and_older)
 
 """ Use isin method for value matching """
 """
@@ -52,10 +52,10 @@ in that list.
 """
 # Filter for employees in HR or Finance departments
 # hr_or_finance = df[(df['Department'] == 'HR') | (df['Department'] == 'Finance')]
-# hr_or_finance = df[df['Department'].isin(['HR', 'Finance'])]
+hr_or_finance = df[df['Department'].isin(['HR', 'Finance'])]
 
-# print("Employees in HR or Finance:")
-# print(hr_or_finance)
+print("Employees in HR or Finance:")
+print(hr_or_finance)
 """
 Here, isin(['HR', 'Finance']) checks which rows in the Department column have a value of either 'HR' or 'Finance'.
 """
@@ -69,9 +69,9 @@ The .notnull() method returns a boolean Series that is True for non-missing valu
 use this to easily remove rows with NaN in a specific column.
 """
 # Filter out rows with missing Salary
-# valid_salary = df[df['Salary'].notnull()]
+valid_salary = df[df['Salary'].notnull()]
 
-# print(valid_salary)
+print(valid_salary)
 
 """ Count filtered rows using len function """
 """
